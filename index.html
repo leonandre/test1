@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leon</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: #3b2f2a;
+      /* 따뜻한 톤의 부드러운 그라데이션: 크림색 → 연한 살구색 */
+      background: linear-gradient(160deg, #fffaf2 0%, #fdeee0 55%, #fbe1cf 100%);
+      background-attachment: fixed;
+      display: flex;
+      justify-content: center;
+      padding: 72px 28px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .bio {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      color: #7a6a61;
+      line-height: 1.6;
+    }
+
+    .links {
+      list-style: none;
+      width: 100%;
+      margin-top: 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* 링크 카드: 글래스 모피즘 느낌, 둥근 모서리 */
+    .links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 18px 24px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #3b2f2a;
+      font-size: 1rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 6px 18px rgba(180, 110, 70, 0.08);
+      /* 호버 효과는 절제된 정도로만 */
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .links a:hover,
+    .links a:focus-visible {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 10px 24px rgba(180, 110, 70, 0.14);
+      outline: none;
+    }
+
+    .emoji { font-size: 1.15rem; line-height: 1; }
+
+    /* 모바일에서도 단정하게 */
+    @media (max-width: 480px) {
+      body { padding: 56px 20px; }
+      h1 { font-size: 1.5rem; }
+      .links { margin-top: 36px; gap: 14px; }
+      .links a { padding: 16px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Leon</h1>
+    <p class="bio">풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요</p>
+
+    <ul class="links">
+      <li><a href="https://github.com/leonandre" target="_blank" rel="noopener"><span class="emoji">🐙</span>GitHub</a></li>
+      <li><a href="mailto:leefrance79@gmail.com"><span class="emoji">📬</span>이메일</a></li>
+    </ul>
+  </main>
+</body>
+</html>
