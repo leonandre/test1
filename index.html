@@ -40,6 +40,7 @@
       font-size: 0.95rem;
       color: #7a6a61;
       line-height: 1.6;
+      word-break: keep-all;
     }
 
     .links {
@@ -77,7 +78,11 @@
       transform: translateY(-2px);
       background: rgba(255, 255, 255, 0.72);
       box-shadow: 0 10px 24px rgba(180, 110, 70, 0.14);
-      outline: none;
+    }
+
+    .links a:focus-visible {
+      outline: 2px solid #b4693f;
+      outline-offset: 3px;
     }
 
     .emoji { font-size: 1.15rem; line-height: 1; }
@@ -86,6 +91,9 @@
     @media (max-width: 480px) {
       body { padding: 56px 20px; }
       h1 { font-size: 1.5rem; }
+      /* 좁은 화면에서는 구분선 대신 두 줄로 */
+      .bio span { display: block; }
+      .bio .sep { display: none; }
       .links { margin-top: 36px; gap: 14px; }
       .links a { padding: 16px 20px; }
     }
@@ -94,7 +102,7 @@
 <body>
   <main>
     <h1>Leon</h1>
-    <p class="bio">풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요</p>
+    <p class="bio"><span>프랑스 AI 박사</span><span class="sep"> | </span><span>AI 검색 알고리즘 최적화 · GTM · 데이터센터</span></p>
 
     <ul class="links">
       <li><a href="https://github.com/leonandre" target="_blank" rel="noopener"><span class="emoji">🐙</span>GitHub</a></li>
